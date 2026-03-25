@@ -1,4 +1,4 @@
-## High Peak Software – QA Automation Assignment
+## Onliest LLC – QA Automation Assignment
 
 ### Tools Used
 - Java
